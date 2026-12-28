@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 730" role="img" aria-label="The junk removal superhero standing with hands on hips, wearing a hard hat, mask, orange work suit and blue tarp cape">
+  <style>
+    .cape { transform-origin: 260px 200px; animation: sway 3.2s ease-in-out infinite alternate }
+    @keyframes sway { from { transform: skewX(-3deg) } to { transform: skewX(4deg) } }
+    @media (prefers-reduced-motion: reduce) { .cape { animation: none } }
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g class="cape">
+      <path fill="#1148D8" stroke="#0B1238" stroke-width="9" d="M175 200C120 330 90 480 50 640C130 610 170 660 260 640C350 620 390 668 470 630C430 480 400 330 345 200Z"/>
+      <path stroke="#0A2E96" stroke-width="8" d="M150 340C130 440 118 520 108 590M372 340C392 440 402 520 412 600"/>
+      <path stroke="#E2B04A" stroke-width="19" stroke-dasharray="0 50" d="M80 610C140 592 175 636 260 616C345 598 390 640 446 610"/>
+      <path stroke="#0B1238" stroke-width="8" stroke-dasharray="0 50" d="M80 610C140 592 175 636 260 616C345 598 390 640 446 610"/>
+    </g>
+
+    <path stroke="#0B1238" stroke-width="86" d="M225 440L195 640M295 440L325 640"/>
+    <path stroke="#FF5A1F" stroke-width="68" d="M225 440L195 640M295 440L325 640"/>
+    <path stroke="#E9EEF4" stroke-width="17" stroke-linecap="butt" d="M173 551L241 561M347 551L279 561"/>
+    <path fill="#9A6035" stroke="#0B1238" stroke-width="9" d="M150 640H238V708H122C122 682 150 676 150 640ZM370 640H282V708H398C398 682 370 676 370 640Z"/>
+    <path stroke="#0B1238" stroke-width="6" d="M172 658H206M168 674H202M348 658H314M352 674H318"/>
+
+    <path stroke="#0B1238" stroke-width="58" stroke-linecap="butt" d="M260 160V210"/>
+    <path stroke="#B87A4E" stroke-width="42" stroke-linecap="butt" d="M260 160V210"/>
+
+    <path fill="#FF5A1F" stroke="#0B1238" stroke-width="9" d="M172 207C200 190 320 190 348 207C354 290 322 360 320 442H200C198 360 166 290 172 207Z"/>
+    <path stroke="#E9EEF4" stroke-width="15" stroke-linecap="butt" d="M207 201L214 404M313 201L306 404M198 352H322"/>
+    <path fill="#0B1238" d="M200 406H320V440H200Z"/>
+    <rect x="243" y="402" width="34" height="42" rx="5" fill="#DDF52C" stroke="#0B1238" stroke-width="7"/>
+    <circle cx="260" cy="274" r="41" fill="#DDF52C" stroke="#0B1238" stroke-width="8"/>
+    <path stroke="#0B1238" stroke-width="12" d="M242 293V256L260 278L278 256V293"/>
+
+    <path stroke="#0B1238" stroke-width="62" d="M184 228L106 322L188 400M336 228L414 322L332 400"/>
+    <path stroke="#FF5A1F" stroke-width="44" d="M184 228L106 322L188 400M336 228L414 322L332 400"/>
+    <circle cx="194" cy="408" r="28" fill="#fff" stroke="#0B1238" stroke-width="9"/>
+    <circle cx="326" cy="408" r="28" fill="#fff" stroke="#0B1238" stroke-width="9"/>
+    <path stroke="#0B1238" stroke-width="6" d="M196 398H212M196 412H214M324 398H308M324 412H306"/>
+
+    <ellipse cx="260" cy="120" rx="53" ry="61" fill="#C98B5E" stroke="#0B1238" stroke-width="9"/>
+    <path fill="#1148D8" stroke="#0B1238" stroke-width="7" d="M206 108H314V130C300 152 276 148 260 134C244 148 220 152 206 130Z"/>
+    <ellipse cx="234" cy="127" rx="11" ry="7" fill="#fff"/>
+    <ellipse cx="286" cy="127" rx="11" ry="7" fill="#fff"/>
+    <path stroke="#0B1238" stroke-width="7" d="M240 159Q262 171 282 156"/>
+    <path fill="#fff" stroke="#0B1238" stroke-width="9" d="M198 98C196 14 324 14 322 98Z"/>
+    <path stroke="#0B1238" stroke-width="7" d="M244 38V84M276 38V84"/>
+    <rect x="182" y="90" width="156" height="19" rx="9" fill="#fff" stroke="#0B1238" stroke-width="8"/>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="A superhero in an orange work suit and a blue tarp cape, flying with a couch on one hand">
+  <style>
+    .still { display: none }
+    @media (prefers-reduced-motion: reduce) { .moving { display: none } .still { display: inline } }
+  </style>
+  <g transform="rotate(-14 450 300)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+
+    <g class="moving">
+      <path fill="#1148D8" stroke="#0B1238" stroke-width="9" d="M540 318C450 250 350 310 250 250C180 208 120 236 50 190C72 240 44 290 78 356C150 340 220 410 310 384C390 360 450 398 530 374Z">
+        <animate attributeName="d" dur="1.1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M540 318C450 250 350 310 250 250C180 208 120 236 50 190C72 240 44 290 78 356C150 340 220 410 310 384C390 360 450 398 530 374Z;M540 318C450 290 350 240 250 268C180 288 120 200 44 216C60 270 50 310 64 376C140 396 220 350 310 392C390 424 450 380 530 374Z;M540 318C450 250 350 310 250 250C180 208 120 236 50 190C72 240 44 290 78 356C150 340 220 410 310 384C390 360 450 398 530 374Z"/>
+      </path>
+      <path stroke="#0A2E96" stroke-width="8" d="M500 345C430 300 330 340 140 290">
+        <animate attributeName="d" dur="1.1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M500 345C430 300 330 340 140 290;M500 345C430 330 330 290 140 312;M500 345C430 300 330 340 140 290"/>
+      </path>
+      <path stroke="#E2B04A" stroke-width="17" stroke-dasharray="0 40" d="M80 220C98 254 76 296 102 336">
+        <animate attributeName="d" dur="1.1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M80 220C98 254 76 296 102 336;M72 238C86 278 78 314 90 358;M80 220C98 254 76 296 102 336"/>
+      </path>
+      <path stroke="#0B1238" stroke-width="7" stroke-dasharray="0 40" d="M80 220C98 254 76 296 102 336">
+        <animate attributeName="d" dur="1.1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".4 0 .6 1;.4 0 .6 1" values="M80 220C98 254 76 296 102 336;M72 238C86 278 78 314 90 358;M80 220C98 254 76 296 102 336"/>
+      </path>
+    </g>
+    <g class="still">
+      <path fill="#1148D8" stroke="#0B1238" stroke-width="9" d="M540 318C450 250 350 310 250 250C180 208 120 236 50 190C72 240 44 290 78 356C150 340 220 410 310 384C390 360 450 398 530 374Z"/>
+      <path stroke="#0A2E96" stroke-width="8" d="M500 345C430 300 330 340 140 290"/>
+      <path stroke="#E2B04A" stroke-width="17" stroke-dasharray="0 40" d="M80 220C98 254 76 296 102 336"/>
+      <path stroke="#0B1238" stroke-width="7" stroke-dasharray="0 40" d="M80 220C98 254 76 296 102 336"/>
+    </g>
+
+    <!-- far leg -->
+    <path stroke="#0B1238" stroke-width="66" d="M345 402L255 456L172 428"/>
+    <path stroke="#D9430F" stroke-width="48" d="M345 402L255 456L172 428"/>
+    <path stroke="#0B1238" stroke-width="68" d="M172 428L150 420"/>
+    <path stroke="#7A4A28" stroke-width="50" d="M172 428L150 420"/>
+    <!-- near leg -->
+    <path stroke="#0B1238" stroke-width="70" d="M345 398L215 414L105 432"/>
+    <path stroke="#FF5A1F" stroke-width="52" d="M345 398L215 414L105 432"/>
+    <path stroke="#E9EEF4" stroke-width="15" stroke-linecap="butt" d="M194 392L201 442"/>
+    <path stroke="#0B1238" stroke-width="72" d="M112 431L84 436"/>
+    <path stroke="#9A6035" stroke-width="54" d="M112 431L84 436"/>
+
+    <!-- far arm, fist first -->
+    <path stroke="#0B1238" stroke-width="58" d="M520 374L640 376L728 350"/>
+    <path stroke="#D9430F" stroke-width="41" d="M520 374L640 376L728 350"/>
+    <circle cx="748" cy="343" r="29" fill="#fff" stroke="#0B1238" stroke-width="9"/>
+    <path stroke="#0B1238" stroke-width="6" d="M752 332H772M752 345H774"/>
+
+    <!-- neck and head -->
+    <path stroke="#0B1238" stroke-width="48" d="M535 348L578 328"/>
+    <path stroke="#B87A4E" stroke-width="32" d="M535 348L578 328"/>
+    <path fill="#C98B5E" stroke="#0B1238" stroke-width="8" d="M556 288L636 286C638 300 642 308 653 320L640 328C640 346 622 356 602 353C574 350 554 330 556 288Z"/>
+    <path fill="#1148D8" stroke="#0B1238" stroke-width="6" d="M555 302L639 296C645 312 636 326 618 322L557 320Z"/>
+    <ellipse cx="623" cy="309" rx="9" ry="6" fill="#fff"/>
+    <path stroke="#0B1238" stroke-width="6" d="M610 338Q624 341 631 332"/>
+    <path fill="#fff" stroke="#0B1238" stroke-width="9" d="M546 296C540 226 638 214 652 278L686 284L684 296L548 306Z"/>
+    <path stroke="#0B1238" stroke-width="6" d="M582 238C600 226 620 230 630 244"/>
+
+    <!-- torso -->
+    <path fill="#FF5A1F" stroke="#0B1238" stroke-width="9" d="M535 322C562 340 558 402 520 412L350 432C316 432 310 372 342 362Z"/>
+    <path stroke="#E9EEF4" stroke-width="17" stroke-linecap="butt" d="M452 344L461 414M412 352L421 418"/>
+    <path stroke="#0B1238" stroke-width="17" stroke-linecap="butt" d="M362 363L370 425"/>
+
+    <!-- couch -->
+    <g stroke="#0B1238" stroke-width="9" fill="#FF9DB5">
+      <path d="M362 180V196M628 180V196" stroke-width="16"/>
+      <rect x="365" y="62" width="260" height="96" rx="20"/>
+      <rect x="365" y="146" width="260" height="38" fill="#E97A97"/>
+      <rect x="374" y="122" width="121" height="34" rx="10"/>
+      <rect x="495" y="122" width="121" height="34" rx="10"/>
+      <rect x="333" y="98" width="46" height="86" rx="17"/>
+      <rect x="611" y="98" width="46" height="86" rx="17"/>
+    </g>
+
+    <!-- near arm, holding the couch -->
+    <path stroke="#0B1238" stroke-width="62" d="M506 358L468 288L492 226"/>
+    <path stroke="#FF5A1F" stroke-width="44" d="M506 358L468 288L492 226"/>
+    <path stroke="#E9EEF4" stroke-width="14" stroke-linecap="butt" d="M463 254L502 268"/>
+    <path fill="#fff" stroke="#0B1238" stroke-width="9" d="M468 224C462 206 452 200 450 190H542C540 204 526 212 520 232Z"/>
+  </g>
+</svg>
